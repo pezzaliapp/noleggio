@@ -1,6 +1,6 @@
 /* service-worker.js — Rel01_noleggio */
 
-const CACHE_NAME = "noleggio-cache-v3"; // ↑ incrementa SEMPRE
+const CACHE_NAME = "noleggio-cache-v4"; // ↑ incrementa SEMPRE
 const ASSETS = [
   "./",
   "./index.html",
